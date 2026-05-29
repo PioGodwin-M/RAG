@@ -1,0 +1,4 @@
+faiss-cpu
+openai
+pypdf
+numpy

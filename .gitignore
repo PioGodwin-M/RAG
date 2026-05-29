@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+
+# Generated/Cached Data (FAISS vector database and chunk cache)
+pdf_chunks.pkl
+pdf_vector.index
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
